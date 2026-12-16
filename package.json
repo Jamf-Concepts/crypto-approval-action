@@ -19,7 +19,8 @@
     "url": "git+https://github.com/Jamf-Concepts/crypto-approval-action.git"
   },
   "overrides": {
-    "undici": ">=6.28.1"
+    "undici": "^8.12.2",
+    "ws": "^8.23.0"
   },
   "keywords": [
     "github-actions",
